@@ -42,6 +42,10 @@ Seoul World Model 2 (SWM2) is an agentic world simulator for a real city. From a
 - Seoul Drive Model (SDM) — will be released soon.
 - MetroMesh — will be released soon.
 
+## Acknowledgements
+
+We would like to sincerely thank everyone at NAVER AI Lab and NAVER LABS who contributed their time, expertise, and feedback throughout this work. We are grateful to Junyoung Seo and Sangdoo Yun for early-stage discussions and to Geonmo Gu for setting up the infrastructure. We also thank Jongchae Na, Hye Kyung Byun, and ByoungSuk Ji for their guidance on the use of map data and metadata. Their support and collaboration are greatly appreciated.
+
 ## Citation
 
 ```bibtex
