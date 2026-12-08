@@ -18,9 +18,11 @@
 [Junho Kim](https://github.com/taki0112)<sup>2</sup>,
 [Jong Chul Ye](https://bispl-website.github.io/professor/)<sup>1</sup>,
 [Sujung Kim](https://www.linkedin.com/in/sujung-kim-a9588b395/)<sup>3</sup>,
-[Jin-Hwa Kim](https://wityworks.com/)<sup>2,4</sup>
+[Jin-Hwa Kim](https://wityworks.com/)<sup>2,4,†</sup>
 
 <sup>1</sup>KAIST AI &nbsp;&nbsp; <sup>2</sup>NAVER AI Lab &nbsp;&nbsp; <sup>3</sup>NAVER LABS &nbsp;&nbsp; <sup>4</sup>SNU AIIS
+
+<sup>†</sup>Corresponding author
 
 </div>
 
