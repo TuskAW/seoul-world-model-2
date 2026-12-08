@@ -40,7 +40,7 @@ Seoul World Model 2 (SWM2) is an agentic world simulator for a real city. From a
 
 - [Seoul World Model (SWM1)](https://seoul-world-model.github.io/) — real-city video generation across Seoul from street-view images.
 - [Seoul Drive Model (SDM)](https://seoul-drive-model.github.io/) — a driving world model that turns real Seoul streets into programmable driving worlds.
-- MetroMesh — will be released soon.
+- [MetroMesh](https://metro-mesh.github.io/) — textured city-scale 3D mesh generation from sparse aerial views.
 
 ## Acknowledgements
 
